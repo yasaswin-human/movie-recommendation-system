@@ -41,8 +41,7 @@ pickle – model serialization
 🚀 Getting Started
 1. Clone the repository
 bash
-git clone https://github.com/yasaswin-human/movie-recommender.git
-cd movie-recommender
+git clone https://github.com/yasaswin-human/movie-recommendation-system.git
 2. Install dependencies
 bash
 pip install streamlit pandas scikit-learn
