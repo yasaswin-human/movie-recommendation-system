@@ -41,7 +41,7 @@ pickle – model serialization
 🚀 Getting Started
 1. Clone the repository
 bash
-git clone https://github.com/yourusername/movie-recommender.git
+git clone https://github.com/yasaswin-human/movie-recommender.git
 cd movie-recommender
 2. Install dependencies
 bash
@@ -72,4 +72,4 @@ Contributions, issues, and feature requests are welcome!
 Feel free to open an issue or submit a pull request.
 
 📄 License
-This project is open source and available under the MIT License.
+No license
